@@ -22,7 +22,7 @@ We are a software development and tech education startup based in Egypt. We brid
 
 ### 📬 Connect With Us
 
-- 💼 **LinkedIn:** [BDev Company Page]([YOUR_LINKEDIN_URL](https://www.linkedin.com/company/b-deveolper/))
-- 🌐 **Facebook:** [BDev Official]([YOUR_FACEBOOK_URL](https://www.facebook.com/buliddeveloper))
+- 💼 **LinkedIn:** [BDev Company Page](https://www.linkedin.com/company/b-deveolper/)
+- 🌐 **Facebook:** [BDev Official](https://www.facebook.com/buliddeveloper)
 ---
 *© 2026 BDev. Building code that scales.*
