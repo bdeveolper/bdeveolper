@@ -1,28 +1,20 @@
 # Welcome to BDev 🚀
 
-We are a software development and tech education startup based in Egypt. We bridge the gap between academic learning and the tech industry by building real-world software products and training top-tier developers.
+**BDev** is a software engineering and tech training company based in Egypt. We build scalable digital products, custom business systems, and AI-powered solutions while training developers through practical, industry-aligned programs.
 
----
+## 💻 What We Do
+* **Software & Systems Engineering:** Building web platforms, cross-platform mobile applications, custom ERP solutions, and automation workflows tailored to business needs.
+* **Practical Training & Simulated Internships:** Bridging academic study and real-world engineering through hands-on tracks, team projects, and code reviews.
 
-### 💻 What We Do
+## 🛠️ Core Technologies & Tools
+* **Front-end & Web:** React, Angular, TypeScript, JavaScript, HTML5, CSS3
+* **Mobile:** Flutter, Dart
+* **Back-end, Databases & Cloud:** .NET / C#, SQL Server, Firebase, Supabase, Cloudflare Pages
+* **UI/UX & Workflow:** Figma, Git, GitHub, Agile / Scrum
 
-- **Software Engineering:** Building cross-platform mobile apps (Flutter), web platforms (Angular/Web), and modern digital solutions.
-- **Practical Training Tracks:** Delivering simulated internship experiences, hands-on team projects, and senior-mentored code reviews.
+## 🌐 Links & Contact
+* **Website:** [BDev Official Website](https://b-developer-eg.pages.dev)
+* **LinkedIn:** [BDev Company Page](#)
+* **Facebook:** [BDev Official](#)
 
----
-
-### 🛠️ Tech Stack & Tools
-
-- **Mobile:** Flutter | Dart
-- **Web & Front-end:** HTML5 | CSS3 | JavaScript | Angular
-- **Design & UX:** Figma
-- **Version Control & Management:** Git | GitHub | Agile/Scrum
-
----
-
-### 📬 Connect With Us
-
-- 💼 **LinkedIn:** [BDev Company Page](https://www.linkedin.com/company/b-deveolper/)
-- 🌐 **Facebook:** [BDev Official](https://www.facebook.com/buliddeveloper)
----
-*© 2026 BDev. Building code that scales.*
+© 2026 BDev. Building code that scales.
