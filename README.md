@@ -1,18 +1,17 @@
 # Welcome to BDev 🚀
 
-**BDev** is a software engineering and tech training company based in Egypt. We build scalable digital products, custom business systems, and AI-powered solutions while training developers through practical, industry-aligned programs.
+**BDev** is a software engineering and tech training company based in Egypt. We help businesses and organizations turn ideas into reliable digital products, custom management systems, and AI-enabled workflows, while preparing developers through hands-on practical programs.
 
-## 💻 What We Do
-* **Software & Systems Engineering:** Building web platforms, cross-platform mobile applications, custom ERP solutions, and automation workflows tailored to business needs.
-* **Practical Training & Simulated Internships:** Bridging academic study and real-world engineering through hands-on tracks, team projects, and code reviews.
+## 💡 Overview
+We combine product engineering with real-world execution so clients get scalable software built for actual operations, and trainees gain practical experience aligned with market standards.
 
-## 🛠️ Core Technologies & Tools
-* **Front-end & Web:** React, Angular, TypeScript, JavaScript, HTML5, CSS3
-* **Mobile:** Flutter, Dart
-* **Back-end, Databases & Cloud:** .NET / C#, SQL Server, Firebase, Supabase, Cloudflare Pages
-* **UI/UX & Workflow:** Figma, Git, GitHub, Agile / Scrum
+## 🚀 Our Core Services
+* **Custom Web & Mobile Applications:** End-to-end development of responsive web platforms and cross-platform mobile apps designed for speed, usability, and growth.
+* **Business Systems & ERP Solutions:** Tailored operational systems, dashboards, and internal tools built around real business workflows.
+* **AI & Process Automation:** Practical automation and intelligent features that reduce manual work and improve day-to-day efficiency.
+* **Practical Training & Simulated Internships:** Industry-focused tracks, team projects, and code reviews that bridge academic study and real software teams.
 
-## 🌐 Links & Contact
+## 🌐 Connect With Us
 * **Website:** [BDev Official Website](https://b-developer-eg.pages.dev)
 * **LinkedIn:** [BDev Company Page](#)
 * **Facebook:** [BDev Official](#)
