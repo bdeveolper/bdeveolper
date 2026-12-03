@@ -13,7 +13,7 @@ We combine product engineering with real-world execution so clients get scalable
 
 ## 🌐 Connect With Us
 * **Website:** [BDev Official Website](https://b-developer-eg.pages.dev)
-* **LinkedIn:** [BDev Company Page](#)
-* **Facebook:** [BDev Official](#)
+* **LinkedIn:** [BDev Company Page](https://www.linkedin.com/company/b-deveolper/)
+* **Facebook:** [BDev Official](https://www.facebook.com/share/1K6PazzW4W/)
 
 © 2026 BDev. Building code that scales.
